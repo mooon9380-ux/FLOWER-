@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --print: #851328;
+    --roo: #851328;
+}
+body{
+   
+    direction: rtl;
+    background-color: #851328;
+  
+
+}
+.main-container{
+    background-color: var(--roo);
+    display: flex;
+    min-height: 100vh;;
+}
+.main-container aside{
+    background-color:var(--roo);
+    padding: 75px 20px 10px;
+    color: rgb(57, 30, 133);
+    width:190px;
+    border-radius: 15px;
+    border: 2px solid #080608; /* لون الإطار  */
+    box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #68043b; /* تأثير التوهج */
+    transition: 0.3s ease-in-out;
+    margin-left: 10px;
+}
+.main-container aside ul{
+    list-style: none;
+    height: 100%;
+    position: relative;
+    font-size: 14px;
+}
+.main-container aside ul li.logout{
+    position: absolute;
+    bottom: 0;
+}
+.main-container aside ul li a{
+    color: rgb(255, 255, 255);
+    display: block;
+    text-decoration: none;
+    font-weight: bolder;
+    padding: 10px 8px ;
+    margin-bottom: 5px;
+}
+.main-container aside ul li a.active,
+.main-container aside ul li:hover{
+    border-radius: 5px;
+    background-color:#0d5252;
+}
+.main-container aside ul li a span{
+    margin-right: 10px;
+}
+
+/*******************************************/
+
+.main-container section{
+    padding: 5px;
+    margin-top: -2px;
+    width: 100%;
+}
+.main-container section .header{
+    background-color:var(--roo);
+    justify-content: space-between; 
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    align-items: center;
+    border: 2px solid #080608; /* لون الإطار  */
+    box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #A0243A; /* تأثير التوهج */
+    transition: 0.3s ease-in-out;
+    display: flex; 
+   
+    color: white;     
+}
+.main-container section .header .profile{
+    display: flex;  
+    align-items: center;
+}
+.main-container section .header .logo{
+    font-size: 3rem;
+    margin-top:1px ;
+    width: 30%;
+    list-style: none;
+  color:#0d5252;
+   padding-left: 30px;
+ }
+  .logo span{
+    color:black;
+ 
+ }
+
+
+ .profile .input a{
+ 
+  
+        font-size: 24px;
+        color:#075a5a;
+        margin: 10px;
+        transition: 0.3s;
+        text-decoration: none;
+       
+    }
+    
+    .profile .input a:hover {
+        color: #851328; /* تغيير اللون عند التمرير */
+        transform: scale(1.2); /* تكبير بسيط عند التمرير */
+    
+    
+}
+ .profile .img{
+    height: 60px;
+    width: 60px;
+    overflow: hidden;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #050405; /* تأثير التوهج */
+    margin-right: 10px;
+
+}
+.main-container section .header .profile .img img{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 50%;
+}
+/********************************* البوم الصور**************************************/
+
+
+.photos-album {
+    text-align: center;
+    padding: 50px 20px;
+   background-color: #851328;
+   border: 2px solid #080608; /* لون الإطار  */
+   box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #A0243A; /* تأثير التوهج */
+  
+}
+
+.sec-title h2 {
+    font-size: 2em;
+    color: #000000;
+    margin-bottom: 10px;
+    margin-top: 30px;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+.sec-title p {
+    font-size: 1.2em;
+    color: rgb(255, 255, 255);
+    margin-bottom: 30px;
+    animation: fadeInDown 1.2s ease-in-out;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    padding: 20px;
+   margin-top: 20px;
+}
+
+.flower-card {
+    background:#012b2b;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 250px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.flower-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.flower-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid #ffffff;
+    transition: transform 0.3s ease-in-out;
+    
+}
+
+.flower-card:hover img {
+    transform: scale(1.05);
+}
+
+.flower-info {
+    padding: 15px;
+}
+
+.flower-info h3 {
+    margin: 0;
+    color: rgb(255, 255, 255);
+    font-size: 1.5em;
+}
+
+.flower-info p {
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+    margin-top: 5px;
+}
+

@@ -1,0 +1,278 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --print: #851328;
+  --roo: #851328;
+}
+body{
+ 
+  direction: rtl;
+  background-color: black;
+
+}
+.main-container{
+  background-color: var(--roo);
+  display: flex;
+  min-height: 100vh;;
+}
+.main-container aside{
+  background-color:var(--roo);
+  padding: 75px 20px 10px;
+  color: rgb(57, 30, 133);
+  width:190px;
+  border-radius: 15px;
+  border: 2px solid #080608; /* لون الإطار  */
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #68043b; /* تأثير التوهج */
+  transition: 0.3s ease-in-out;
+  margin-left: 10px;
+}
+.main-container aside ul{
+  list-style: none;
+  height: 100%;
+  position: relative;
+  font-size: 14px;
+}
+.main-container aside ul li.logout{
+  position: absolute;
+  bottom: 0;
+}
+.main-container aside ul li a{
+  color: rgb(255, 255, 255);
+  display: block;
+  text-decoration: none;
+  font-weight: bolder;
+  padding: 10px 8px ;
+  margin-bottom: 5px;
+}
+.main-container aside ul li a.active,
+.main-container aside ul li:hover{
+  border-radius: 5px;
+  background-color:#0d5252;
+}
+.main-container aside ul li a span{
+  margin-right: 10px;
+}
+
+/*******************************************/
+
+.main-container section{
+  padding: 5px;
+  margin-top: -2px;
+  width: 100%;
+}
+.main-container section .header{
+  background-color:var(--roo);
+  justify-content: space-between; 
+  margin-bottom: 15px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  align-items: center;
+  border: 2px solid #080608; /* لون الإطار  */
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #68043b; /* تأثير التوهج */
+  transition: 0.3s ease-in-out;
+  display: flex; 
+ 
+  color: white;     
+}
+.main-container section .header .profile{
+  display: flex;  
+  align-items: center;
+}
+.main-container section .header .logo{
+  font-size: 3rem;
+  margin-top:1px ;
+  width: 30%;
+  list-style: none;
+color:#0d5252;
+ padding-left: 30px;
+}
+.logo span{
+  color:black;
+
+}
+
+
+.profile .input a{
+
+
+      font-size: 24px;
+      color:#075a5a;
+      margin: 10px;
+      transition: 0.3s;
+      text-decoration: none;
+     
+  }
+  
+  .profile .input a:hover {
+      color: #851328; /* تغيير اللون عند التمرير */
+      transform: scale(1.2); /* تكبير بسيط عند التمرير */
+  
+  
+}
+.profile .img{
+  height: 60px;
+  width: 60px;
+  overflow: hidden;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #050405; /* تأثير التوهج */
+  margin-right: 10px;
+
+}
+.main-container section .header .profile .img img{
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 50%;
+}
+/*********************** صفحة اتصل بنا************************/
+.cell{
+
+    margin:20px;
+   }
+   .form{
+   padding: 40px;
+   margin: 20px;
+   max-width: 900px;
+     display: flex;
+     justify-content: space-between;
+     background-image: url(../img/2bee72d26fa309cc237122a5fceb4a76.jpg);
+     border-radius: 15px;
+    border: 2px solid #080608; /* لون الإطار  */
+    box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #000000; /* تأثير التوهج */
+   }
+   .form .right{
+    
+     border-radius: 5px;
+     background-color:var(--roo);
+     direction: rtl;
+    width: 600px;
+    margin: 30px;
+    border-radius: 15px;
+    box-shadow: 0 .5rem 1rem  rgb(0, 0, 0, .15);
+   
+   }
+   .form .right h1{
+     padding-top: 20px;
+     padding-bottom: 10px;
+     font-size: 30px;
+   padding-right: 30px;
+     color:var(--main-color);
+   }
+   .form .right .input-box{
+   direction: rtl;
+   display: flex;
+   border: none;
+   transform: matrix(-50%);
+   padding: 10px;
+   padding-left: 20px;
+   padding-right: 20px;
+   
+   }
+   .right .input-box input{
+     border-radius: 4px;
+   font-size: 16px;
+   border: none;
+   width: 100%;
+   padding: 10px;
+   height: 30px;
+   outline: none;
+   background-color: #e0e4e7;
+   margin-right: 7px;
+   }
+   .right .input-box input:hover{
+     box-shadow:0 0 20px #000000, 0 0 2px #000000;
+   }
+   .right .input-box2 input:hover {
+    box-shadow:0 0 20px #000000, 0 0 2px #000000;
+   }
+   .right .input-box2 { 
+     direction: rtl;
+     border: none;
+     transform: matrix(-50%);
+     padding-left: 25px;
+   padding-right: 20px;
+   
+   }
+   .right .input-box2 input{ 
+   font-size: 16px;
+   border: none;
+   width: 100%;
+   background-color: #e0e4e7;
+   padding-bottom: 60px;
+   outline: none;
+   padding-top: 10px;
+   border-radius: 4px;
+   padding-right: 10px;
+   margin-right: 7px;
+   }
+   .right .send{
+     position: relative;
+     display: flex;
+     padding-bottom: 50px;
+   }
+   .right .btn{
+   margin: 20px;
+   cursor: pointer;
+     color: rgb(250, 235, 235);
+     width: 100px;
+     border-radius: 5px;
+     font-weight: bolder;
+   padding: 5px;
+   border: none;
+   font-size: medium;
+   height: 30px;
+   position: absolute;
+   left: 10px;
+   padding-right: 15px;
+   padding-left: 15px;
+   background-color:var(--roo);
+   }
+   .right .btn:hover{
+     box-shadow:0 0 8px rgb(13, 13, 14);
+   background-color:#0d5252;
+   }
+   .send i{
+     color:rgb(12, 9, 9); 
+     font-size: 1.5rem;
+     width: 10px;
+     height: 19px;
+   }
+   
+   .form .lift{
+   background-color:var(--roo);
+     width: 50%;
+     border-radius: 20px;
+     height: 50%;
+    margin: 30px;
+  
+   
+   }
+   .lift .mmj {
+     text-align: center;
+     padding: 10px;
+     width: 450px;
+    background-color: var(--gray-back-color);
+    box-shadow: 8px 5px rgb(0, 0, 0, .15);
+     border-radius: 20px;
+   
+   box-shadow:5px  black;}
+   .lift .mmj img{
+     width: 400px;
+     border-radius: 5px;
+   }
+   .container{
+     padding: 0 15px;
+     margin: 0 auto;
+   }
+   .break-line{
+     background-color: var(--main-color);
+     width: 100%;
+     margin-bottom: 50px;
+     height: 2px;
+   }
+   
+
+   

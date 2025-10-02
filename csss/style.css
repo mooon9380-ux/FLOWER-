@@ -1,0 +1,505 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+:root{
+    --print:#A0243A;
+    --roo: rgb(11, 104, 104);
+} 
+
+body{
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh ;
+    background-color:rgb(8, 12, 12);
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    
+}
+.one{
+ 
+  background-color:rgb(8, 12, 12);
+  padding-top: 10px;
+  padding-bottom: 10px;
+  display: flex;
+  width: 100%;
+
+ 
+}
+
+.one .logo{
+        font-size: 3rem;
+        margin-top:1px ;
+        width: 30%;
+        list-style: none;
+      color: rgb(31, 128, 128);
+       padding-left: 30px;
+     }
+     .one .logo span{
+        color:var(--print);
+     
+     }
+ 
+     .one .SS  {
+        Position: Relative;
+        width: 500px;
+        Height: 50px;
+        Background:var(--print);
+        Border-Radius: 10px;
+        Display: Flex;
+        justify-content:center;
+        Align-items: center; ;
+       
+    }
+    .SS  a{
+    
+     position: relative;
+  display: inline-block;
+    font-size: 1em;
+    font-weight:bold;
+    flex-direction: column;
+    Color: White ;
+    text-decoration: none;
+    padding: 0 13px;
+    z-index: 1;
+    }
+    
+    .one .SS span{
+    position: absolute;
+    top: 0;
+    Left: 0;
+    Width: 85px;
+    Height: 100%;
+    background-color:var(--roo);
+    border-radius: 7px;
+    transition: 0.5s;
+
+    
+    }
+
+    .one .SS a:nth-child(1):hover~span
+    {
+    
+    Left: 0px;
+    
+    }
+    
+    .one .SS a:nth-child(2):Hover~Span{
+    
+    left: 79px;
+    
+    }
+    
+    .one .SS  a:nth-child(3):Hover~Span{
+    
+        left: 150px;
+    }
+    .one .SS a:nth-child(4):Hover~Span{
+    
+        left: 230px;
+    
+    }
+    
+  .one .SS a:nth-child(5):Hover~Span{
+    
+        left: 300px;
+    }
+    .one .SS a:nth-child(6):Hover~Span{
+    
+        left: 415px;
+    }
+ 
+    .one .icon{
+    margin-right: 20px;
+    margin-left: 150px;
+    }
+    .one .icon a{
+        font-size: 1.5rem;
+        margin: 1.2rem;
+        text-decoration: none;
+        color: var(--print);
+      
+   
+
+     
+    }
+ .one .icon a:hover{
+        color: var(--roo);
+        
+    }
+/************************************************/
+.home {
+   background-image: url(../img/20250421_181542_٠٠٠٠.png);
+    height: calc(93vh - 57.2px);
+    background-size: cover;
+    position: relative;
+    padding-bottom: 30px;
+padding-top: 20px;
+}
+.home .landing{
+position: absolute;
+top: 0;
+height: 100%;
+background-color: rgb(0 0 0 /0.5);
+width: 100%;
+}
+.home .container{
+    text-align: center;
+    position:  relative;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+}
+
+
+.search{
+    width: 15%;
+    display: flex;
+    padding-bottom: 2px;
+    border-bottom:1px  solid var(--roo);
+    margin: 10px 0 30px;
+    margin-left: 25px;
+
+}
+.search i{
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+    color: var(--roo);
+}
+.search input{
+width: 100%;
+margin-left:15px ;
+font-size: 17px;
+border: 0;
+outline: none;
+
+
+}
+
+.home h1{
+    font-size: 100px;
+color: var(--print);
+align-items: center;
+margin-left: 50px;
+}
+
+.home h1 span{
+    color:var(--roo);
+}
+.home h3{
+    font-size: 35px;
+    color: var(--roo);
+    left: 0;
+    align-items: center;
+    margin-left: 150px;
+}
+/*****************************/
+.phto{
+    margin-bottom: 20px;
+    width: 100%;
+   
+    background-color:rgb(8, 12, 12);
+}
+
+.phto h1{
+padding-bottom: 30px;
+padding-top: 20px;
+    text-align: center;
+    color: #fff;
+     font-size: 300%;
+
+}
+.phto .product{
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+    margin-bottom: -200px;
+   padding:20px;
+   align-items:center;
+  
+
+}
+.phto .product img {
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+
+    border-radius: 10px;
+    border: 2px solid var(--print);
+    transition: all ease-in-out 0.5s;
+    
+}
+.phto .product img:hover{
+    width: 40%;
+-webkit-transform: rotate(-10deg);
+   -webkit-transform: scale(1.2); 
+}
+    /*--------------------------------*/
+
+/**************************************/
+.opp {
+    display: flex;
+  background-image: url(../img/20250421_192842_٠٠٠١.png);
+  padding: 40px;
+  text-align: right; /* يجعل النص يبدأ من اليمين */
+  direction: rtl;
+  margin-top: 80px;
+  background-size: cover;
+  width: 100%;
+  border-radius: 15px;
+  border: 2px solid #080608; /* لون الإطار  */
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #68043b; /* تأثير التوهج */
+  transition: 0.3s ease-in-out;
+}
+
+.opp .contact h2{
+    font-size:medium;
+    color: rgb(255, 255, 255);
+    margin-right: 18px;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+
+.opp .contact img{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px; /* زاوية ناعمة للصورة */
+}
+   
+
+
+
+
+.opp .three p{
+    color: white;
+     font-weight: bold;
+}
+
+.opp .three p i{
+    background:#A0243A;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        text-align: center;
+        margin-left: 14px;
+        margin-top: 6px;
+        margin-right: 10px;
+        color: white;
+}
+/*-----------------كود الصف الثاني الي يتكون----------------*/
+.properties {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #080808;
+    color: aliceblue;
+    padding-left: 20px;
+    padding-right: 20px;
+    }
+    .properties .container{
+        display: flex;
+        text-align: center;
+        justify-content: space-between;
+    }
+    .properties .container .col{
+        width: calc(96% / 3);
+    
+    }
+    .properties .container .col .icon{
+        margin-bottom: 15px;
+    }
+    .properties .container .col .icon i{
+        color:#A0243A;
+        font-size: 40px;
+       
+    }
+    .properties .container .col h2{
+        text-transform: uppercase;
+        margin: 15px;
+        color: wheat;
+    }
+    .properties .container .col p{
+        color: wheat;
+        font-weight: bolder;
+        font-style:inherit;
+    }
+    
+    /****************************************/
+    
+    .features{
+        background-color:black;
+       padding: 50px;
+       margin: 30px;
+    }
+    .features .container{
+        display: flex;
+        flex-direction: row-reverse; 
+    }
+    
+    
+    .features .container .text h2{
+        text-align: right; /* يجعل النص يبدأ من اليمين */
+            direction: rtl;
+            color:#E96768;
+        text-transform: uppercase;
+        margin-bottom: 40px;
+        font-weight: bolder;
+        font-family: 'Cairo', sans-serif;
+        font-size: 30px;
+        line-height: 1.8; /* تباعد الأسطر */
+        letter-spacing: 0.5px; /* تباعد خفيف بين الحروف */
+       
+    }
+    .features .container .text p{
+        color:white;
+        flex: 1;
+        text-align: right; /* يجعل النص يبدأ من اليمين */
+        direction: rtl;
+    font-weight: bolder;
+    font-family: 'Cairo', sans-serif;
+        
+         line-height: 1.8; /* تباعد الأسطر */
+         
+    }
+    .features .container .text div{
+        display: flex;
+        align-items: center;
+        font-weight: bolder;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    
+    }
+    
+    .features .container .text div p i{
+        background:#A0243A;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        
+        line-height: 40px;
+        text-align: center;
+        margin-top: 6px;
+        margin-right: 10px;
+      
+    }
+    .features .container img{
+
+    width: 400px;
+    height: 400px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20%;
+    }
+    
+        /*------------------------------------------*/
+        .Software{
+            background-color:black;
+            padding: 50px;
+            margin: 30px;
+             color: #fff;
+
+        }
+     
+        .Software .container{
+            display: flex;
+             
+            
+           
+        }
+    
+    
+        .Software .container .text h2{
+            text-align: right; /* يجعل النص يبدأ من اليمين */
+            direction: rtl;
+        text-transform: uppercase;
+        margin-top: 80px;
+        font-weight: bolder;
+        font-size: 30px;
+        color:#E96768;
+        margin-bottom: 40px;
+        font-family: 'Cairo', sans-serif;
+        
+        line-height: 1.8; /* تباعد الأسطر */
+        letter-spacing: 0.5px; /* تباعد خفيف بين الحروف */
+        }
+        .Software .container .text p{
+            color:white;
+         
+        text-align: right; /* يجعل النص يبدأ من اليمين */
+        direction: rtl;
+        right: 10px;
+        font-weight: bolder;
+         flex: 1;
+         font-family: 'Cairo', sans-serif;
+        
+         line-height: 1.8; /* تباعد الأسطر */
+         letter-spacing: 0.5px; /* تباعد خفيف بين الحروف */
+        
+        }
+        .Software .container .text div{
+        
+            display: flex;
+        align-items: center;
+        font-weight: bolder;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        }
+        .Software .container .text div p i{
+            background:#A0243A;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            margin-top: 6px;
+            margin-right: 10px;
+    }
+    .Software .container img{
+        width: 400px;
+        height: 400px;
+        text-align: center;
+        padding: 20px;
+        border-radius: 20%;
+    }
+    .musc{
+       
+        font-family: 'Cairo', sans-serif;
+        background-color: #000000;
+        text-align: center;
+       
+        margin-top: 250px;
+        margin-bottom: 4px;
+    }
+  
+  
+  .musc button {
+    background-color:#A0243A; /* وردي فاتح */
+    color:#ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+  }
+
+  .musc button:hover {
+    background-color:var(--roo); /* وردي أغمق عند التمرير */
+    transform: scale(1.05);
+  }
+      
+
+   

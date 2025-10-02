@@ -1,0 +1,259 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --print: #851328;
+  --roo: #851328;
+}
+body{
+ 
+  direction: rtl;
+  background-color: black;
+
+}
+.main-container{
+  background-color: var(--roo);
+  display: flex;
+  min-height: 100vh;;
+}
+.main-container aside{
+  background-color:var(--roo);
+  padding: 75px 20px 10px;
+  color: rgb(57, 30, 133);
+  width:190px;
+  border-radius: 15px;
+  border: 2px solid #080608; /* لون الإطار  */
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #68043b; /* تأثير التوهج */
+  transition: 0.3s ease-in-out;
+  margin-left: 10px;
+}
+.main-container aside ul{
+  list-style: none;
+  height: 100%;
+  position: relative;
+  font-size: 14px;
+}
+.main-container aside ul li.logout{
+  position: absolute;
+  bottom: 0;
+}
+.main-container aside ul li a{
+  color: rgb(255, 255, 255);
+  display: block;
+  text-decoration: none;
+  font-weight: bolder;
+  padding: 10px 8px ;
+  margin-bottom: 5px;
+}
+.main-container aside ul li a.active,
+.main-container aside ul li:hover{
+  border-radius: 5px;
+  background-color:#0d5252;
+}
+.main-container aside ul li a span{
+  margin-right: 10px;
+}
+
+/*******************************************/
+
+.main-container section{
+  padding: 5px;
+  margin-top: -2px;
+  width: 100%;
+}
+.main-container section .header{
+  background-color:var(--roo);
+  justify-content: space-between; 
+  margin-bottom: 15px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  align-items: center;
+  border: 2px solid #080608; /* لون الإطار  */
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #68043b; /* تأثير التوهج */
+  transition: 0.3s ease-in-out;
+  display: flex; 
+ 
+  color: white;     
+}
+.main-container section .header .profile{
+  display: flex;  
+  align-items: center;
+}
+.main-container section .header .logo{
+  font-size: 3rem;
+  margin-top:1px ;
+  width: 30%;
+  list-style: none;
+color:#0d5252;
+ padding-left: 30px;
+}
+.logo span{
+  color:black;
+
+}
+
+
+.profile .input a{
+
+
+      font-size: 24px;
+      color:#075a5a;
+      margin: 10px;
+      transition: 0.3s;
+      text-decoration: none;
+     
+  }
+  
+  .profile .input a:hover {
+      color: #851328; /* تغيير اللون عند التمرير */
+      transform: scale(1.2); /* تكبير بسيط عند التمرير */
+  
+  
+}
+.profile .img{
+  height: 60px;
+  width: 60px;
+  overflow: hidden;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #070607, 0 0 20px #080808, 0 0 30px #050405; /* تأثير التوهج */
+  margin-right: 10px;
+
+}
+.main-container section .header .profile .img img{
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+ /******************صفحة من نحن *********************/
+
+
+
+
+
+/* حاوية القسم */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 900px; /* تحديد عرض ثابت بدلاً من نسبة */
+  width: 100%; /* ضمان عدم تجاوز العرض */
+  margin: 80px auto; /* جعل العنصر في المنتصف مع تباعد علوي وسفلي */
+ background-image:url(../img/aba7996525a545184a43766390fa06b3.jpg);
+  padding: 30px; /* زيادة المساحة الداخلية */
+  border-radius: 15px;
+
+  background-repeat: no-repeat; /* تمنع تكرار الصورة */
+  background-size: cover; /* تجعل الصورة تغطي الحاوية بالكامل */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+ 
+}
+
+
+
+.about-container:hover {
+  transform: scale(1.02);
+}
+
+/* النصوص */
+.about-content {
+  flex: 1;
+  text-align: right;
+  padding: 20px;
+}
+
+.about-content h2 {
+  font-size: 28px;
+  color: #851328;
+  margin-bottom: 10px;
+  animation: fadeInLeft 1s ease-in-out;
+}
+
+.about-content span {
+  color: #851328;
+  font-weight: bold;
+}
+
+.about-content p {
+  font-size: 18px;
+  color: rgb(0, 0, 0);
+  line-height: 1.6;
+  margin-bottom: 10px;
+  animation: fadeInLeft 1.5s ease-in-out;
+}
+
+/* صورة الزهور */
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+  animation: fadeInRight 1s ease-in-out;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+/* زر التواصل */
+.contact-btn {
+  background:#851328;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.contact-btn:hover {
+  background:#013535;
+  transform: scale(1.1);
+}
+
+/* تحريك العناصر */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* تحسين التجاوب مع الأجهزة */
+@media (max-width: 768px) {
+  .about-container {
+      flex-direction: column;
+      text-align: center;
+  }
+  .about-content {
+      padding: 10px;
+  }
+  .about-image img {
+      max-width: 300px;
+  }
+}
